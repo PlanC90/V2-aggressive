@@ -1,8 +1,8 @@
 {
-  "version": "V230",
-  "version_code": 230,
+  "version": "V231",
+  "version_code": 231,
   "repo": "https://github.com/PlanC90/V2-aggressive.git",
   "download_url": "https://raw.githubusercontent.com/PlanC90/V2-aggressive/main/PlanCTraderV2.exe",
-  "release_notes": "PlanC Trader V2 V230 Sürümü - Performans ve kâr koruma geliştirmeleri.",
-  "updated_at": "2026-12-02 14:38:02"
+  "release_notes": "PlanC Trader V2 V231 Sürümü - Performans ve kâr koruma geliştirmeleri.",
+  "updated_at": "2026-12-02 14:44:55"
 }
