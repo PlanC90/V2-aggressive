@@ -1,8 +1,8 @@
 {
-  "version": "V255",
-  "version_code": 255,
+  "version": "V256",
+  "version_code": 256,
   "repo": "https://github.com/PlanC90/V2-aggressive.git",
   "download_url": "https://raw.githubusercontent.com/PlanC90/V2-aggressive/main/PlanCTraderV2.exe",
-  "release_notes": "PlanC Trader V2 V255 Sürümü - Performans ve kâr koruma geliştirmeleri.",
-  "updated_at": "2026-12-08 15:38:45"
+  "release_notes": "PlanC Trader V2 V256 Sürümü - Performans ve kâr koruma geliştirmeleri.",
+  "updated_at": "2026-12-08 16:46:59"
 }
